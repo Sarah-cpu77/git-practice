@@ -9,3 +9,11 @@
 这一行是在GitHub网页端里直接编辑添加的
 这一行是在网页端第二次编辑添加的
 这一行实在feature-notes分支上添加的
+【项目说明】
+本仓库是《Git版本控制与GitHub远程仓库实战实验教程》的练习仓库，用于练习本地提交、远程推送、分支合并与冲突解决。
+
+常用命令：
+git status
+git add .
+git commit -m "说明"
+git log --oneline --graph --all
